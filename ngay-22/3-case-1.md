@@ -1,31 +1,31 @@
-# 3 · Case study 1 — <!-- Điền tên case -->
+# 3 · Case study 1 — Uber ADS, Tempe (2018)
 
-> Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
+Ngành: **Mobility / autonomous driving**.
 
 ## Brief Case
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | Uber Technologies, Advanced Technologies Group (ATG); ADS thử nghiệm trên Volvo XC90. [1] |
+| 2. Thời gian, địa điểm / bối cảnh | 18/03/2018, Tempe, Arizona, Hoa Kỳ; thử nghiệm trên đường công cộng ban đêm, có người vận hành an toàn. [1] |
+| 3. AI được dùng để làm gì | Nhận biết môi trường và điều khiển xe trên tuyến thử nghiệm. [1] |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | Xe va chạm làm một người đi bộ tử vong. ADS phân loại và dự đoán đường đi không đúng; người vận hành mất tập trung. NTSB xác định mất giám sát là nguyên nhân có khả năng xảy ra cao nhất, đồng thời nêu thiếu sót quản trị an toàn của Uber góp phần gây tai nạn. [1][2] |
+| 5. Số liệu có nguồn | **5,6 giây trước va chạm:** ADS phát hiện đối tượng; **1,2 giây trước va chạm:** xác định tình huống va chạm sắp xảy ra, lúc này thiết kế dựa vào người vận hành và không phanh khẩn cấp để giảm hậu quả. [1, mục 1.1, trang in 1]<br>**1 người đi bộ tử vong; người vận hành không bị thương.** [2] |
+| 6. Nguồn | **[1]** *Collision Between Vehicle Controlled by Developmental Automated Driving System and Pedestrian, Tempe, Arizona, March 18, 2018*, NTSB, HAR-19/03; thông qua **19/11/2019**, phát hành lại sửa tiêu đề **26/06/2020** — [báo cáo](https://www.ntsb.gov/investigations/AccidentReports/Reports/HAR1903.pdf).<br>**[2]** *Collision Between Vehicle Controlled by Developmental Automated Driving System and Pedestrian*, NTSB, hồ sơ HWY18MH010; trang không ghi ngày đăng riêng, trình bày kết quả điều tra của báo cáo 2019 — [hồ sơ](https://www.ntsb.gov/investigations/Pages/HWY18MH010.aspx). Truy cập 08/12/2026. |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận:** các mốc và hậu quả trên; lỗi giám sát và các yếu tố góp phần theo NTSB. [1][2]<br>**Nhận định của tôi:** kỳ vọng con người cứu tình huống trong thời gian ngắn là một điểm yếu của thiết kế an toàn.<br>**Chưa có bằng chứng:** xác suất/tần suất lỗi toàn đội xe; thành phần mã hay trọng số model cụ thể gây sai phân loại. Kết luận điều tra an toàn không tự xác lập trách nhiệm pháp lý. |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Khi ADS xác định cần xử lý va chạm ở mốc 1,2 giây nhưng cơ chế dự phòng vẫn trông vào người vận hành. [1] |
+| 2. Stakeholder bị ảnh hưởng | Người đi bộ không sử dụng dịch vụ; người vận hành; Uber ATG; cơ quan quản lý thử nghiệm. [1][2] |
+| 3. Failure mode | **Over reliance / automation complacency:** nguồn nêu thiếu cơ chế xử lý sự chủ quan của người vận hành khi dùng tự động hóa. [2] Nhận diện sai là lỗi kỹ thuật quan sát được, không gán thành hallucination. |
+| 4. Layer bắt đầu lỗi | **Giả thuyết phân loại: Safety system.** Thiết kế bỏ phanh khẩn cấp giảm hậu quả, dựa vào người vận hành, là căn cứ. [1] Sai phân loại có thể liên quan Model, nhưng chưa đủ dữ liệu để xác định lớp khởi phát duy nhất. |
+| 5. Harm xảy ra là gì? | **Đã xảy ra:** người đi bộ tử vong; người vận hành không bị thương. [2] **Nguy cơ:** người vận hành chịu ảnh hưởng tâm lý; Uber thiệt hại vận hành/uy tín; cơ quan quản lý phải điều chỉnh giám sát. Chưa định lượng các tác động này. |
+| 6. Harm lens | **Injury — tổn hại thể chất**, hậu quả tử vong. |
+| 7. Severity | **Nghiêm trọng:** hậu quả tử vong được xác nhận. [2] |
+| 8. Scale | **1 người tử vong trong sự cố này**. [2] Chưa đánh giá số người bị ảnh hưởng gián tiếp. |
+| 9. Probability | Chưa đủ dữ liệu để đánh giá. Thiếu mẫu số km/chuyến và số tình huống tương tự. |
+| 10. Frequency | Chưa đủ dữ liệu để đánh giá. Một vụ được điều tra không cho biết tần suất trên đội xe theo thời gian. |
+| 11. Vì sao? | Severity và Scale dựa vào hậu quả cụ thể [2]. Các mốc trước va chạm [1] giải thích chuỗi rủi ro, không đo Probability hoặc Frequency. Cần tổng số sự cố tương đồng, thời gian theo dõi và mức phơi nhiễm trước khi chấm hai trường này. |

@@ -88,10 +88,10 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin đầu bài
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Ngành đã chọn: <!-- Chọn đúng một: HR / tuyển dụng · Giáo dục / AI tutor · Y tế / symptom checker / health assistant · Mobility / autonomous driving · Media / news / social / political assistant · Content creator -->
+- Họ và tên: Nguyễn Văn Tuấn
+- Mã học viên: 2A202604121
+- Lớp: K5-L3B / Track 1
+- Ngành đã chọn: Mobility / autonomous driving
 
 | Mục | File |
 |---|---|
@@ -100,3 +100,9 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 | 4. Case study 2 | [`ngay-22/4-case-2.md`](ngay-22/4-case-2.md) |
 | 5. Case study 3 (nếu có) | [`ngay-22/5-case-3.md`](ngay-22/5-case-3.md) |
 | 6. Bảng tổng hợp ngắn của cả bàn | [`ngay-22/6-bang-tong-hop-ban.md`](ngay-22/6-bang-tong-hop-ban.md) |
+
+## Bản bài làm cá nhân
+
+[Bản gộp](ngay-22/BAI_LAM_CA_NHAN.md) / [Kiểm tra](ngay-22/kiem-tra-ca-nhan.txt).
+
+Phần thảo luận nhóm để sau theo yêu cầu học viên.

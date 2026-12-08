@@ -1,10 +1,12 @@
 # 2 · Industry Risk Snapshot
 
-> Điền theo [Bước 1–2](../docs/03-industry-snapshot.md). Ngành ghi ở mục 1 của [README](../README.md). Mỗi dòng có **đánh giá** và **lý do**.
+Ngành đã chọn: **Mobility / autonomous driving**. Phạm vi gồm xe thử nghiệm tự hành, robotaxi và hỗ trợ lái có giám sát. Phân biệt năng lực từng hệ thống; Autopilot trong case Tesla là hỗ trợ lái cấp độ 2, cần tài xế giám sát, không phải xe hoàn toàn tự lái.
 
 | Nội dung | Đánh giá của tôi và lý do |
 |---|---|
-| 1. Những tác hại chính có thể xảy ra | <!-- Điền: nhóm người hoặc đối tượng bị ảnh hưởng + loại tổn hại --> |
-| 2. Mức độ high stakes | <!-- Điền: Thấp / Trung bình / Cao + vì sao --> |
-| 3. Dữ liệu nhạy cảm có thể được sử dụng | <!-- Điền: các loại dữ liệu nhạy cảm, không ghi dữ liệu thật --> |
-| 4. Nhu cầu human review | <!-- Điền: mức độ cần review, ai review, review ở thời điểm nào --> |
+| 1. Những tác hại chính có thể xảy ra | Người đi bộ, người đi xe đạp, tài xế và hành khách có thể bị thương hoặc tử vong khi xe nhận diện sai, lập kế hoạch sai hay xử lý khẩn cấp không an toàn. Người không dùng dịch vụ vẫn chịu rủi ro trên đường công cộng. Chủ xe và doanh nghiệp có nguy cơ thiệt hại tài sản, gián đoạn hoạt động; cơ quan quản lý có thể đánh giá sai nếu báo cáo thiếu. Hai vụ tử vong và hành vi kéo lê được dẫn tại các case dưới đây; các thiệt hại chưa có nguồn được xem là nguy cơ. |
+| 2. Mức độ high stakes | **Cao.** Quyết định điều khiển tác động trực tiếp đến tính mạng và thân thể, có thể diễn ra quá nhanh để con người sửa kịp. Căn cứ: Uber Tempe và Tesla Williston đều có người tử vong; Cruise cho thấy xe đã dừng vẫn có thể tiếp tục tạo nguy hiểm. Đây là nhận định mức ngành từ các case, không phải tỷ lệ tai nạn toàn ngành. |
+| 3. Dữ liệu nhạy cảm có thể được sử dụng | Hình ảnh có thể nhận diện người, biển số; video trong khoang xe, trạng thái chú ý của tài xế; vị trí chính xác và lịch sử hành trình; thông tin tài khoản/hành khách; dữ liệu tai nạn, sức khỏe hoặc thương tích trong xử lý sự cố. Đây là các loại có thể được xử lý tùy sản phẩm, không khẳng định cả ba hệ thống đều thu thập đầy đủ. Vị trí và video có thể tiết lộ danh tính, thói quen hoặc nơi đến nhạy cảm. |
+| 4. Nhu cầu human review | **Rất cao, theo nhiều thời điểm.** Trước triển khai: kỹ sư an toàn và người thẩm định độc lập xem phạm vi vận hành, ca hiếm, phương án dừng an toàn. Khi vận hành: tài xế phải giám sát liên tục đối với hỗ trợ lái; xe không người lái cần đội giám sát có quyền yêu cầu dừng và quy trình cứu hộ. Sau sự cố/cập nhật: nhóm an toàn đối chiếu log, video, báo cáo và kiểm thử lại trước mở rộng. Đây là đề xuất; không giả định người giám sát từ xa luôn can thiệp kịp, nên xe phải có guardrail tự động tại chỗ. |
+
+Căn cứ: [Uber — NTSB HAR-19/03](https://www.ntsb.gov/investigations/AccidentReports/Reports/HAR1903.pdf), [Tesla — NTSB HAR-17/02](https://www.ntsb.gov/investigations/AccidentReports/Reports/HAR1702.pdf), [Cruise — hồ sơ thu hồi 23E-086](https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23E086-7725.PDF). Thông tin đầy đủ về ngày và phạm vi nguồn nằm trong từng Brief Case.

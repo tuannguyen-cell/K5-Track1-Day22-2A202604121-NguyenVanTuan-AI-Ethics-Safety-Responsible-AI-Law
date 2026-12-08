@@ -1,0 +1,27 @@
+DAY22 - PERSONAL WORK VALIDATION / 2026-12-08
+Scope: README, Snapshot, three cases, AI log. Group work deferred by user.
+
+README.md · mục 1 Thông tin đầu bài
+  ✓ đủ thông tin, ngành: Mobility / autonomous driving
+
+ngay-22/2-industry-snapshot.md · mục 2
+  ✓ đủ 4 dòng, đã điền
+
+ngay-22/3-case-1.md
+  ✓ đủ 7 mục Brief Case, 11 trường Harm Map, 2 đường dẫn nguồn
+  ! 2/4 trường Severity–Frequency ghi 'Chưa đủ dữ liệu để đánh giá': nhớ giải thích ở trường 11
+
+ngay-22/4-case-2.md
+  ✓ đủ 7 mục Brief Case, 11 trường Harm Map, 2 đường dẫn nguồn
+  ! 2/4 trường Severity–Frequency ghi 'Chưa đủ dữ liệu để đánh giá': nhớ giải thích ở trường 11
+
+ngay-22/5-case-3.md
+  ✓ đủ 7 mục Brief Case, 11 trường Harm Map, 3 đường dẫn nguồn
+  ! 3/4 trường Severity–Frequency ghi 'Chưa đủ dữ liệu để đánh giá': nhớ giải thích ở trường 11
+
+ngay-22/AI_SUPPORT_LOG.md
+  ✓ 4 dòng đã điền
+
+UTF-8, filled personal tables, table widths, untouched group template: PASS
+Personal validation errors: 0
+Full-repo checker reports 7 missing group items, intentionally deferred.
