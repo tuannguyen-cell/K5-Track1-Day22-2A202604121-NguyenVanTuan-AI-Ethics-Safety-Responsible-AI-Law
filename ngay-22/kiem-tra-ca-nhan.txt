@@ -1,5 +1,5 @@
-DAY22 - PERSONAL WORK VALIDATION / 2026-12-08
-Scope: README, Snapshot, three cases, AI log. Group work deferred by user.
+DAY22 - PERSONAL WORK RECHECK / 2026-12-08
+Original sources reopened; numeric claims and limitations reviewed.
 
 README.md · mục 1 Thông tin đầu bài
   ✓ đủ thông tin, ngành: Mobility / autonomous driving
@@ -22,6 +22,5 @@ ngay-22/5-case-3.md
 ngay-22/AI_SUPPORT_LOG.md
   ✓ 4 dòng đã điền
 
-UTF-8, filled personal tables, table widths, untouched group template: PASS
 Personal validation errors: 0
-Full-repo checker reports 7 missing group items, intentionally deferred.
+Review change: clarify Uber probable cause as investigation conclusion, not incident probability.

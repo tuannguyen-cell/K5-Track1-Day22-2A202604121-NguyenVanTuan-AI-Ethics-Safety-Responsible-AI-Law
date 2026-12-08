@@ -105,4 +105,8 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 [Bản gộp](ngay-22/BAI_LAM_CA_NHAN.md) / [Kiểm tra](ngay-22/kiem-tra-ca-nhan.txt).
 
-Phần thảo luận nhóm để sau theo yêu cầu học viên.
+Bàn gần cửa gồm Bùi Phước Anh (Y tế), Bùi Anh Dũng (Giáo dục) và Nguyễn Văn Tuấn (Mobility).
+
+- [Bản bài nộp gộp cá nhân và bảng tổng hợp nhóm](ngay-22/BAI_NOP_DAY22.md)
+- [Bảng thảo luận nhóm](ngay-22/6-bang-tong-hop-ban.md)
+- [Kết quả kiểm tra toàn bài](ngay-22/kiem-tra-toan-bai.txt)
